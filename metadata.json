@@ -1,0 +1,6 @@
+{
+  "name": "没u烦恼io",
+  "description": "西门美月匈XD的个人网站——具有强烈新丑风/新粗野主义（Neo-brutalism）风格的潮流个人主页，包含关于我、文章日志、视频库、地理盲盒产品等丰富的创意版块。",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
